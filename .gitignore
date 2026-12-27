@@ -1,0 +1,18 @@
+# Build artifacts
+student_ews
+student_ews.exe
+*.o
+*.obj
+build/
+
+# Generated output files
+ews_report.txt
+attention_list.csv
+students_saved.csv
+*.tmp
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
